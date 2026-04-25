@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet new *)",
+      "Bash(dotnet sln *)",
+      "Bash(dotnet add *)",
+      "Bash(dotnet build *)",
+      "Bash(dotnet test *)",
+      "Bash(dotnet nuget *)",
+      "Bash(awk '{print $NF}')",
+      "Bash(xargs -I{} find {} -path \"*/microsoft.openapi/3*/lib/net*/*.dll\")",
+      "Bash(dotnet run *)",
+      "Bash(curl -s http://localhost:5000/swagger/index.html)",
+      "Read(//usr/local/bin/**)",
+      "Read(//Users/wagnermelo/.nvm/versions/**)",
+      "Bash(export PATH=\"$PATH:/opt/homebrew/bin:/usr/local/bin\")",
+      "Read(//Users/wagnermelo/**)"
+    ]
+  }
+}
